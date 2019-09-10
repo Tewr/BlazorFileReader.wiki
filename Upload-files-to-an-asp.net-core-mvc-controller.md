@@ -2,7 +2,7 @@ This is an example how to consume the filestreams produced by the library in an 
 
 Upload.razor
 
-```
+```cs
 @page "/UploadMvc"
 @inject IFileReaderService fileReaderService
 @inject HttpClient HttpClient
@@ -40,7 +40,7 @@ Upload.razor
 
 UploadController.cs
 
-```
+```cs
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;

@@ -32,7 +32,8 @@ Upload.razor
                 (await file.ReadFileInfoAsync()).Name);
         }
 
-        var res = await HttpClient.PostAsync(requestUri: "api/upload/files", content: multipartFormDataContent);
+        var res = await HttpClient.PostAsync(requestUri: "https://myupload.website/api/upload/files", 
+                content: multipartFormDataContent);
         debug = await res.Content.ReadAsStringAsync();
     }
 }
